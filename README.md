@@ -56,9 +56,39 @@
 - Data Interpretation
 
 <!-- FEATURED PROJECTS -->
-## 📂 Featured Projects
 
-\<table>   \<tr>     \<td width="50%">       \<h3>📱 Telecom Customer Churn Analysis\</h3>       \<p>Analyzed telecom customer data using Python to identify churn patterns, explore customer behavior and generate business insights.\</p>       \<p>\<strong>Tools:\</strong> Python, Pandas, NumPy, Matplotlib, Seaborn\</p>       \<a href="[https://github.com/akshayasajeevan/Telecom-Customer-Churn-Analysis](https://github.com/akshayasajeevan/Telecom-Customer-Churn-Analysis)">View Repository →\</a>     \</td>     \<td width="50%">       \<h3>📊 Retail Store Sales Analytics\</h3>       \<p>Analyzed retail sales data to identify sales trends and generate business insights.\</p>       \<p>\<strong>Tools:\</strong> Excel, Power Query, Power BI, DAX\</p>       \<a href="[https://github.com/akshayasajeevan/Retail-Store-Sales-Analysis](https://github.com/akshayasajeevan/Retail-Store-Sales-Analysis)">View Repository →\</a>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<h3>🛒 Amazon Sales Analysis\</h3>       \<p>Developed interactive dashboards to explore Amazon sales data and order performance.\</p>       \<p>\<strong>Tools:\</strong> Power BI, Data Analysis\</p>       \<a href="[https://github.com/akshayasajeevan/Amazon-Sales-Analysis](https://github.com/akshayasajeevan/Amazon-Sales-Analysis)">View Repository →\</a>     \</td>     \<td width="50%">       \<h3>📉 E-Commerce Customer Churn Analysis\</h3>       \<p>Analyzed e-commerce customer data to explore churn patterns, identify customer retention factors and examine the relationship between customer complaints and churn.\</p>       \<p>\<strong>Tools:\</strong> SQL, MySQL, MySQL Workbench\</p>       \<a href="[https://github.com/akshayasajeevan/SQL-E-Commerce-Customer-Churn-Analysis](https://github.com/akshayasajeevan/SQL-E-Commerce-Customer-Churn-Analysis)">View Repository →\</a>     \</td>   \</tr> \</table>
+<h2>📂 Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Telecom Customer Churn Analysis</h3>
+      <p>Analyzed telecom customer data using Python to identify churn patterns, explore customer behavior and generate business insights.</p>
+      <p><strong>Tools:</strong> Python, Pandas, NumPy, Matplotlib, Seaborn</p>
+      <a href="https://github.com/akshayasajeevan/Telecom-Customer-Churn-Analysis">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Retail Store Sales Analytics</h3>
+      <p>Analyzed retail sales data to identify sales trends and generate business insights.</p>
+      <p><strong>Tools:</strong> Excel, Power Query, Power BI, DAX</p>
+      <a href="https://github.com/akshayasajeevan/Retail-Store-Sales-Analysis">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 Amazon Sales Analysis</h3>
+      <p>Developed interactive dashboards to explore Amazon sales data and order performance.</p>
+      <p><strong>Tools:</strong> Power BI, Data Analysis</p>
+      <a href="https://github.com/akshayasajeevan/Amazon-Sales-Analysis">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📉 E-Commerce Customer Churn Analysis</h3>
+      <p>Analyzed e-commerce customer data to explore churn patterns, identify customer retention factors and examine the relationship between customer complaints and churn.</p>
+      <p><strong>Tools:</strong> SQL, MySQL, MySQL Workbench</p>
+      <a href="https://github.com/akshayasajeevan/SQL-E-Commerce-Customer-Churn-Analysis">View Repository →</a>
+    </td>
+  </tr>
+</table>
 
 
 ## 📜 Certifications & Professional Training
