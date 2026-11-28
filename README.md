@@ -63,8 +63,8 @@
   <tr>
     <td width="50%" valign="top">
       <h3>📱 Telecom Customer Churn Analysis</h3>
-      <p>Analyzed telecom customer data using Python to identify churn patterns, explore customer behavior and generate business insights.</p>
-      <p><strong>Tools:</strong> Python, Pandas, NumPy, Matplotlib, Seaborn</p>
+      <p>Analyzed 19,712 telecom customer records using Python to identify churn patterns and generate customer retention insights. Developed an interactive Power BI dashboard to present key findings.</p>
+      <p><strong>Tools:</strong> Python, Pandas, NumPy, Matplotlib, Seaborn, Power BI</p>
       <a href="https://github.com/akshayasajeevan/Telecom-Customer-Churn-Analysis">View Repository →</a>
     </td>
     <td width="50%" valign="top">
