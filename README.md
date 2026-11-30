@@ -1,14 +1,13 @@
 <!-- PROFILE HEADER -->
 <div align="center">
   <h1>Hi, I'm Akshaya S 👋</h1>
-  <h3>B.Sc. Computer Science Graduate | Aspiring Data Analyst</h3>
+  <h3>B.Sc. Computer Science Graduate | Entry-Level Data Analyst</h3>
   <p>Turning data into meaningful insights through analysis, visualization and problem-solving.</p>
   <a href="https://github.com/akshayasajeevan">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
  <a href="https://www.linkedin.com/in/akshaya-sajeevan/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
 </a>
   <a href="mailto:akshayasajeevan596@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -22,7 +21,7 @@
 - 🎓 B.Sc. Computer Science Graduate from Calicut University.
 - 📊 Interested in Data Analytics and Business Intelligence.
 - 📚 Completed the Program in AI-Driven Data Analytics.
-- 🚀 Currently working on my final course project.
+- 🚀 Successfully completed the final project as part of the AI-Driven Data Analytics program.
 - 💡 Interested in transforming raw data into meaningful insights through analytical techniques and visualization.
 
 ## 🛠️ Technical Skills
