@@ -96,7 +96,12 @@
 **Program in AI-Driven Data Analytics** – Entri Software Private Limited
 - Training and final project completed.
 - Certification associated with Illinois Institute of Technology, USA, and NSDC.
-- **Data Analytics Essentials** — Cisco Networking Academy
+
+**Data Analytics Essentials** – Cisco Networking Academy (Digital Badge)
+
+**Workshop Certification** – Luminar Technolab
+
+**Web Development Training** – Keltron Knowledge Centre, Kochi
 
 ## 🎓 Education
 
