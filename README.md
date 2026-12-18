@@ -75,16 +75,16 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 Amazon Sales Analysis</h3>
-      <p>Developed interactive dashboards to explore Amazon sales data and order performance.</p>
-      <p><strong>Tools:</strong> Power BI, Data Analysis</p>
-      <a href="https://github.com/akshayasajeevan/Amazon-Sales-Analysis">View Repository →</a>
-    </td>
-    <td width="50%" valign="top">
       <h3>📉 E-Commerce Customer Churn Analysis</h3>
       <p>Analyzed e-commerce customer data using SQL to explore churn patterns, examine customer complaints and satisfaction, and understand purchasing behaviour and customer retention factors.</p>
       <p><strong>Tools:</strong> SQL, MySQL, MySQL Workbench</p>
       <a href="https://github.com/akshayasajeevan/SQL-E-Commerce-Customer-Churn-Analysis">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 Amazon Sales Analysis</h3>
+      <p>Developed interactive dashboards to explore Amazon sales data and order performance.</p>
+      <p><strong>Tools:</strong> Power BI, Data Analysis</p>
+      <a href="https://github.com/akshayasajeevan/Amazon-Sales-Analysis">View Repository →</a>
     </td>
   </tr>
 </table>
