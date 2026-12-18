@@ -82,7 +82,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>📉 E-Commerce Customer Churn Analysis</h3>
-      <p>Analyzed e-commerce customer data to explore churn patterns, identify customer retention factors and examine the relationship between customer complaints and churn.</p>
+      <p>Analyzed e-commerce customer data using SQL to explore churn patterns, examine customer complaints and satisfaction, and understand purchasing behaviour and customer retention factors.</p>
       <p><strong>Tools:</strong> SQL, MySQL, MySQL Workbench</p>
       <a href="https://github.com/akshayasajeevan/SQL-E-Commerce-Customer-Churn-Analysis">View Repository →</a>
     </td>
