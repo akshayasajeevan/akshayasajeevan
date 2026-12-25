@@ -12,6 +12,10 @@
   <a href="mailto:akshayasajeevan596@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+</a>
+  <a href="./Akshaya_S_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-Download-2E8B57?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  </a>
 </div>
 
 ---
