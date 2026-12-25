@@ -12,9 +12,9 @@
  <a href="mailto:akshayasajeevan596@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
  </a>
- <a href="./Akshaya_S_Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-Download-2E8B57?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
- </a>
+<a href="https://drive.google.com/file/d/1ythYZC_rp31IA80Fz0YCuhA1hSD6oXub/view?usp=sharing" target="_blank">
+  <img src="https://img.shields.io/badge/Resume-View%20%7C%20Download-2E8B57?style=for-the-badge&logo=googledrive&logoColor=white" />
+</a>
 </div>
 
 ---
